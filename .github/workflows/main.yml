@@ -7,9 +7,6 @@ on:
       - '**/*.yml'
     branches:
       - main
-    tags-ignore:
-      - '**'
-  workflow_dispatch:
 
 permissions:
   contents: write

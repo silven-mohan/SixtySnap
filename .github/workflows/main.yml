@@ -26,14 +26,14 @@ jobs:
       # Compilation
 
       - name: Compile SixtySnap
-        run: gcc SixtySnap.c -o SixtySnap
+        run: gcc -Wall -Wextra SixtySnap.c -o SixtySnap
 
       # Run SixtySnap
 
       - name: Run SixtySnap
         run: |
           echo -e "SixtySnap Run:\n" > Test-Run-Result/SixtySnap.txt
-          echo "60" | ./SixtySnap >> Test-Run-Result/SixtySnap.txt
+          ./SixtySnap 3 | tr '\r' '\n' >> Test-Run-Result/SixtySnap.txt
 
       # Push SixtySnap.txt to the repo
 
